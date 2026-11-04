@@ -2,7 +2,7 @@
   "modName": "Alec's Coops!",
   "repository": "Alechilles/AlecsCoops",
   "packaging": "zip",
-  "artifactNameTemplate": "Alec's Coops! v{version}.zip",
+  "artifactNameTemplate": "Alecs-Coops-v{version}.zip",
   "versionSource": "manifest",
   "versionFile": "manifest.json",
   "requiresTameworkDependency": true,
