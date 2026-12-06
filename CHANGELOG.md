@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.8 - Hytale 0.7 Compatibility Hotfix - 2026-10-13
+
+### Changed
+
+- Expanded declared Hytale server compatibility to `>=0.5.0 <0.8.0`, allowing stable Hytale 0.7 while retaining the existing minimum version.
+- Widened the required Alec's Tamework dependency to `>=4.0.0 <6.0.0`, so Coops can load with Tamework 5.
+
 ## 1.0.7 - Tamework 4 Compatibility - 2026-09-14
 
 ### Changed
